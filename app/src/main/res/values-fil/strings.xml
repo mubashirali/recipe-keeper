@@ -1,0 +1,82 @@
+<resources>
+    <!-- General -->
+    <string name="save">I-save</string>
+    <string name="edit">I-edit</string>
+    <string name="add">Magdagdag</string>
+    <string name="cancel">Kanselahin</string>
+    <string name="delete">Burahin</string>
+    <string name="discard">Itapon</string>
+    <string name="record">Mag-record</string>
+    <string name="pause">I-pause</string>
+    <string name="resume">Ituloy</string>
+    <string name="stop">Ihinto</string>
+
+    <!-- Dashboard -->
+    <string name="tagline">Ayusin ang iyong mga likhang-luto</string>
+    <string name="search_hint">Maghanap ng recipe…</string>
+    <string name="all_recipes">Lahat ng Recipe</string>
+    <string name="new_recipe">Bagong Recipe</string>
+    <string name="no_recipes_found">Walang nahanap na recipe</string>
+    <string name="no_recipes_hint">Subukan ang ibang paghahanap o magdagdag ng bagong recipe</string>
+    <string name="no_description">Walang paglalarawan</string>
+    <string name="minutes_short">%1$d min</string>
+
+    <!-- Recipe viewer -->
+    <string name="recipe">Recipe</string>
+    <string name="prep_time_label">ORAS NG PAGHAHANDA</string>
+    <string name="servings_label">BILANG NG SERVING</string>
+    <string name="people">tao</string>
+    <string name="ingredients">Mga Sangkap</string>
+    <string name="instructions">Mga Tagubilin</string>
+    <string name="checked_count">%1$d sa %2$d ang may check</string>
+    <string name="no_description_provided">Walang ibinigay na paglalarawan</string>
+    <string name="no_instructions">Walang ibinigay na tagubilin</string>
+    <string name="delete_recipe">Burahin ang recipe</string>
+    <string name="delete_recipe_confirmation_title">Burahin ang Recipe?</string>
+    <string name="delete_recipe_confirmation_message">Sigurado ka bang buburahin ang \"%1$s\"? Hindi na ito maibabalik.</string>
+
+    <!-- Recipe creator -->
+    <string name="edit_recipe">I-edit ang Recipe</string>
+    <string name="add_photo">Magdagdag ng Larawan</string>
+    <string name="add_recipe_photo">Magdagdag ng Larawan ng Recipe</string>
+    <string name="take_photo">Kumuha ng Larawan</string>
+    <string name="choose_gallery">Pumili sa Gallery</string>
+    <string name="general_info">Pangkalahatang Impormasyon</string>
+    <string name="hint_title">Pamagat ng Recipe</string>
+    <string name="hint_description">Paglalarawan</string>
+    <string name="hint_prep">Paghahanda (min)</string>
+    <string name="hint_servings">Serving</string>
+    <string name="difficulty">Hirap</string>
+    <string name="difficulty_easy">Madali</string>
+    <string name="difficulty_medium">Katamtaman</string>
+    <string name="difficulty_hard">Mahirap</string>
+    <string name="hint_steps">Mga hakbang (isa kada linya)</string>
+    <string name="tags">Mga Tag</string>
+    <string name="hint_categories">Mga kategorya (pinaghihiwalay ng kuwit)</string>
+    <string name="hint_ingredient">Sangkap</string>
+    <string name="hint_qty">Dami</string>
+    <string name="hint_unit">Yunit</string>
+    <string name="remove_ingredient">Alisin ang sangkap</string>
+    <string name="add_something_first">Magdagdag muna ng laman: teksto, larawan, o voice note</string>
+    <string name="save_failed">Hindi na-save: %1$s</string>
+    <string name="voice_recipe_title">Voice recipe</string>
+    <string name="untitled_recipe_title">Recipe na walang pamagat</string>
+    <string name="discard_title">Itapon ang mga pagbabago?</string>
+    <string name="discard_message">May mga hindi pa na-save na pagbabago. Kapag umalis ka ngayon, mawawala ang mga ito.</string>
+    <string name="keep_editing">Magpatuloy sa pag-edit</string>
+
+    <!-- Voice notes -->
+    <string name="voice_notes">Mga voice note</string>
+    <string name="voice_notes_hint">Opsyonal. Sabihin ang recipe sa sarili mong wika.</string>
+    <string name="voice_note_n">Voice note %1$d</string>
+    <string name="play_voice_note_n">I-play ang voice note %1$d</string>
+    <string name="pause_voice_note_n">I-pause ang voice note %1$d</string>
+    <string name="delete_voice_note_n">Burahin ang voice note %1$d</string>
+    <string name="mic_permission_needed">Kailangan ang pahintulot sa mikropono para makapag-record</string>
+    <string name="recording_not_found">Hindi nahanap ang recording</string>
+    <string name="rec_stopped_saved">Huminto ang recording. Na-save ang clip.</string>
+    <string name="rec_stopped_failed">Hindi inaasahang huminto ang recording at hindi ma-save</string>
+    <string name="rec_start_failed">Hindi masimulan ang recording. Ginagamit ba ang mikropono?</string>
+    <string name="rec_failed">Pumalya ang recording</string>
+    <string name="rec_too_short">Masyadong maikli ang recording o pumalya</string>
+</resources>

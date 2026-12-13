@@ -1,0 +1,82 @@
+<resources>
+    <!-- General -->
+    <string name="save">Simpan</string>
+    <string name="edit">Ubah</string>
+    <string name="add">Tambah</string>
+    <string name="cancel">Batal</string>
+    <string name="delete">Hapus</string>
+    <string name="discard">Buang</string>
+    <string name="record">Rekam</string>
+    <string name="pause">Jeda</string>
+    <string name="resume">Lanjutkan</string>
+    <string name="stop">Berhenti</string>
+
+    <!-- Dashboard -->
+    <string name="tagline">Atur kreasi kuliner Anda</string>
+    <string name="search_hint">Cari resep…</string>
+    <string name="all_recipes">Semua Resep</string>
+    <string name="new_recipe">Resep Baru</string>
+    <string name="no_recipes_found">Resep tidak ditemukan</string>
+    <string name="no_recipes_hint">Coba pencarian lain atau tambahkan resep baru</string>
+    <string name="no_description">Tanpa deskripsi</string>
+    <string name="minutes_short">%1$d mnt</string>
+
+    <!-- Recipe viewer -->
+    <string name="recipe">Resep</string>
+    <string name="prep_time_label">WAKTU PERSIAPAN</string>
+    <string name="servings_label">PORSI</string>
+    <string name="people">orang</string>
+    <string name="ingredients">Bahan</string>
+    <string name="instructions">Cara Membuat</string>
+    <string name="checked_count">%1$d dari %2$d dicentang</string>
+    <string name="no_description_provided">Deskripsi tidak tersedia</string>
+    <string name="no_instructions">Instruksi tidak tersedia</string>
+    <string name="delete_recipe">Hapus resep</string>
+    <string name="delete_recipe_confirmation_title">Hapus Resep?</string>
+    <string name="delete_recipe_confirmation_message">Yakin ingin menghapus \"%1$s\"? Tindakan ini tidak dapat dibatalkan.</string>
+
+    <!-- Recipe creator -->
+    <string name="edit_recipe">Ubah Resep</string>
+    <string name="add_photo">Tambah Foto</string>
+    <string name="add_recipe_photo">Tambah Foto Resep</string>
+    <string name="take_photo">Ambil Foto</string>
+    <string name="choose_gallery">Pilih dari Galeri</string>
+    <string name="general_info">Info Umum</string>
+    <string name="hint_title">Judul Resep</string>
+    <string name="hint_description">Deskripsi</string>
+    <string name="hint_prep">Persiapan (mnt)</string>
+    <string name="hint_servings">Porsi</string>
+    <string name="difficulty">Tingkat Kesulitan</string>
+    <string name="difficulty_easy">Mudah</string>
+    <string name="difficulty_medium">Sedang</string>
+    <string name="difficulty_hard">Sulit</string>
+    <string name="hint_steps">Langkah (satu per baris)</string>
+    <string name="tags">Tag</string>
+    <string name="hint_categories">Kategori (pisahkan dengan koma)</string>
+    <string name="hint_ingredient">Bahan</string>
+    <string name="hint_qty">Jml</string>
+    <string name="hint_unit">Satuan</string>
+    <string name="remove_ingredient">Hapus bahan</string>
+    <string name="add_something_first">Tambahkan sesuatu dulu: teks, foto, atau catatan suara</string>
+    <string name="save_failed">Gagal menyimpan: %1$s</string>
+    <string name="voice_recipe_title">Resep suara</string>
+    <string name="untitled_recipe_title">Resep tanpa judul</string>
+    <string name="discard_title">Buang perubahan?</string>
+    <string name="discard_message">Ada perubahan yang belum disimpan. Jika Anda keluar sekarang, perubahan akan hilang.</string>
+    <string name="keep_editing">Lanjutkan mengedit</string>
+
+    <!-- Voice notes -->
+    <string name="voice_notes">Catatan suara</string>
+    <string name="voice_notes_hint">Opsional. Ucapkan resep dalam bahasa Anda sendiri.</string>
+    <string name="voice_note_n">Catatan suara %1$d</string>
+    <string name="play_voice_note_n">Putar catatan suara %1$d</string>
+    <string name="pause_voice_note_n">Jeda catatan suara %1$d</string>
+    <string name="delete_voice_note_n">Hapus catatan suara %1$d</string>
+    <string name="mic_permission_needed">Izin mikrofon diperlukan untuk merekam</string>
+    <string name="recording_not_found">Rekaman tidak ditemukan</string>
+    <string name="rec_stopped_saved">Rekaman dihentikan. Klip disimpan.</string>
+    <string name="rec_stopped_failed">Rekaman berhenti tiba-tiba dan tidak dapat disimpan</string>
+    <string name="rec_start_failed">Tidak dapat memulai rekaman. Apakah mikrofon sedang digunakan?</string>
+    <string name="rec_failed">Rekaman gagal</string>
+    <string name="rec_too_short">Rekaman terlalu singkat atau gagal</string>
+</resources>

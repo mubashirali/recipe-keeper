@@ -1,0 +1,82 @@
+<resources>
+    <!-- General -->
+    <string name="save">保存</string>
+    <string name="edit">编辑</string>
+    <string name="add">添加</string>
+    <string name="cancel">取消</string>
+    <string name="delete">删除</string>
+    <string name="discard">放弃</string>
+    <string name="record">录音</string>
+    <string name="pause">暂停</string>
+    <string name="resume">继续</string>
+    <string name="stop">停止</string>
+
+    <!-- Dashboard -->
+    <string name="tagline">整理您的美食创作</string>
+    <string name="search_hint">搜索食谱…</string>
+    <string name="all_recipes">全部食谱</string>
+    <string name="new_recipe">新建食谱</string>
+    <string name="no_recipes_found">未找到食谱</string>
+    <string name="no_recipes_hint">试试其他搜索，或添加新食谱</string>
+    <string name="no_description">暂无描述</string>
+    <string name="minutes_short">%1$d 分钟</string>
+
+    <!-- Recipe viewer -->
+    <string name="recipe">食谱</string>
+    <string name="prep_time_label">准备时间</string>
+    <string name="servings_label">份量</string>
+    <string name="people">人份</string>
+    <string name="ingredients">食材</string>
+    <string name="instructions">做法</string>
+    <string name="checked_count">已勾选 %1$d/%2$d</string>
+    <string name="no_description_provided">未提供描述</string>
+    <string name="no_instructions">未提供做法</string>
+    <string name="delete_recipe">删除食谱</string>
+    <string name="delete_recipe_confirmation_title">删除食谱？</string>
+    <string name="delete_recipe_confirmation_message">确定要删除“%1$s”吗？此操作无法撤销。</string>
+
+    <!-- Recipe creator -->
+    <string name="edit_recipe">编辑食谱</string>
+    <string name="add_photo">添加照片</string>
+    <string name="add_recipe_photo">添加食谱照片</string>
+    <string name="take_photo">拍照</string>
+    <string name="choose_gallery">从相册选择</string>
+    <string name="general_info">基本信息</string>
+    <string name="hint_title">食谱标题</string>
+    <string name="hint_description">描述</string>
+    <string name="hint_prep">准备时间（分钟）</string>
+    <string name="hint_servings">份量</string>
+    <string name="difficulty">难度</string>
+    <string name="difficulty_easy">简单</string>
+    <string name="difficulty_medium">中等</string>
+    <string name="difficulty_hard">困难</string>
+    <string name="hint_steps">步骤（每行一步）</string>
+    <string name="tags">标签</string>
+    <string name="hint_categories">分类（用逗号分隔）</string>
+    <string name="hint_ingredient">食材</string>
+    <string name="hint_qty">数量</string>
+    <string name="hint_unit">单位</string>
+    <string name="remove_ingredient">移除食材</string>
+    <string name="add_something_first">请先添加内容：文字、照片或语音备忘</string>
+    <string name="save_failed">保存失败：%1$s</string>
+    <string name="voice_recipe_title">语音食谱</string>
+    <string name="untitled_recipe_title">未命名食谱</string>
+    <string name="discard_title">放弃更改？</string>
+    <string name="discard_message">您有未保存的更改。现在离开，这些更改将会丢失。</string>
+    <string name="keep_editing">继续编辑</string>
+
+    <!-- Voice notes -->
+    <string name="voice_notes">语音备忘</string>
+    <string name="voice_notes_hint">可选。用您自己的语言说出食谱。</string>
+    <string name="voice_note_n">语音备忘 %1$d</string>
+    <string name="play_voice_note_n">播放语音备忘 %1$d</string>
+    <string name="pause_voice_note_n">暂停语音备忘 %1$d</string>
+    <string name="delete_voice_note_n">删除语音备忘 %1$d</string>
+    <string name="mic_permission_needed">录音需要麦克风权限</string>
+    <string name="recording_not_found">未找到录音</string>
+    <string name="rec_stopped_saved">录音已停止，片段已保存。</string>
+    <string name="rec_stopped_failed">录音意外停止，无法保存</string>
+    <string name="rec_start_failed">无法开始录音。麦克风是否被占用？</string>
+    <string name="rec_failed">录音失败</string>
+    <string name="rec_too_short">录音过短或失败</string>
+</resources>
